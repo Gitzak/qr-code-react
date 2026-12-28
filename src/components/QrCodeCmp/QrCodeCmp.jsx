@@ -12,9 +12,9 @@ export const QrCodeCmp = () => {
   const [downloading, setDownloading] = useState(false);
   const [error, setError] = useState("");
   const qrRef = useRef(null);
-  const text = value.trim();
+  const text = value;
   const tooLong = new TextEncoder().encode(text).length > MAX_BYTES;
-  const ready = Boolean(text) && !tooLong;
+  const ready = Boolean(text.trim()) && !tooLong;
 
   const downloadQRCode = async () => {
     const svg = qrRef.current?.querySelector("svg");
