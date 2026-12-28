@@ -49,6 +49,10 @@ npm run preview  # Preview the production build
 npm run lint     # Check JavaScript and JSX
 ```
 
+## Deployment
+
+The live demo is linked above. The legacy Azure Static Web Apps workflow is no longer triggered automatically by pushes or pull requests. To prepare a deployment, run `npm run build` locally and publish the generated `dist/` directory to your static hosting provider.
+
 ## How to use
 
 1. Enter a website address or text in **Link or text**.
